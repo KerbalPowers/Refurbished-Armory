@@ -7,15 +7,15 @@ These mods added various modern missile launchers, missiles, guns and sensors, f
 
 ## Malfunc Industries
 <img width="4400" height="1799" alt="Refurbished_Malfunc_Compare" src="https://github.com/user-attachments/assets/62ffc396-a93c-4e98-8235-21aff687ed97" />
-The original Malfunc can be found [here](https://forum.kerbalspaceprogram.com/topic/132330-112bda-01101-malfunc-weaponry-r09mk29-launcher-and-friends-may-04/#comments)
+The original Malfunc can be found <a href="https://forum.kerbalspaceprogram.com/topic/132330-112bda-01101-malfunc-weaponry-r09mk29-launcher-and-friends-may-04/#comments">here</a>
 
 ## Promethium Experimental Weaponry
 <img width="4400" height="1644" alt="Refurbished_PEW_Compare" src="https://github.com/user-attachments/assets/7f683ac9-3862-472d-afa0-d87644bda758" />
-The original P.E.W can be found [here](https://spacedock.info/mod/237/P.E.W)
+The original P.E.W can be found <a href="https://spacedock.info/mod/237/P.E.W">here</a>
 
 ## KerbalField
 <img width="4400" height="1629" alt="Refurbished_KerbalField_Compare" src="https://github.com/user-attachments/assets/910fa699-a28a-4578-8d7a-fcd208ea82f1" />
-The full version of KerbalField can be found [here](https://codeberg.org/cypherthe3rd/Kerbalfield-ER)
+The full version of KerbalField can be found <a href="https://codeberg.org/cypherthe3rd/Kerbalfield-ER">here</a>
 
 ## BD Armory
 <img width="4400" height="1364" alt="Refurbished_BDArmory_Munitions_Compare" src="https://github.com/user-attachments/assets/f75c9c83-cb9d-4053-b27d-65c230b3dc89" />
